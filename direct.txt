@@ -1,9 +1,8 @@
 # Bettbox / Mihomo 自定义直连规则集 (classical)
-# 更新时间: 2026-12-02 20:56:50 +08:00
-# 生效条目: 7 条
+# 更新时间: 2026-12-02 20:56:55 +08:00
+# 生效条目: 6 条
 
 DOMAIN-KEYWORD,api.ipdata.co
-DOMAIN-KEYWORD,api.ipdata
 DOMAIN-SUFFIX,xianluji.wszzz.ccwu.cc
 IP-CIDR,20.63.219.222/32,no-resolve
 DOMAIN-SUFFIX,amcp.5418891.xyz
