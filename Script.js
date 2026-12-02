@@ -855,7 +855,7 @@ function buildFunctionalGroups(filteredProxies, generatedRegionGroups, customize
   functionalGroups.push({
     ...selectBaseOption,
     name: '默认代理',
-    proxies: [...groupNamesOfSelect, ...baseGroupNames, ...customGroupNames],
+    proxies: [...groupNamesOfSelect, ...baseGroupNames, ...customGroupNames, ...allProxiesNames],
     icon: `${iconBaseUrl}Proxy.svg`,
   });
 
