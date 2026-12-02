@@ -1,8 +1,8 @@
 # Bettbox / Mihomo 自定义直连规则集 (classical)
-# 更新时间: 2026-12-03 00:26:37 +08:00
+# 更新时间: 2026-12-03 00:26:47 +08:00
 # 生效条目: 11 条
 
-DOMAIN-KEYWORD,saodu6.top
+DOMAIN-SUFFIX,saodu6.top
 DOMAIN-KEYWORD,5165163.xyz
 DOMAIN-SUFFIX,tmdb.5418891.xyz
 DOMAIN-SUFFIX,tmdb.eplayerx.com
